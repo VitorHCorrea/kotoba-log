@@ -1,0 +1,40 @@
+:root {
+    --papel: #f2f3ef;
+    --tinta: #161a23;
+    --indigo: #2b3a67;
+    --destaque: #88a4e1;
+}
+
+body {
+    background: var(--papel);
+    color: var(--tinta);
+    font-family: sans-serif;
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+    line-height: 1.6;
+}
+
+h1 {
+    color: var(--indigo);
+}
+
+nav a {
+  margin-right: 1rem;
+}
+
+nav a[aria-current="page"] {
+  font-weight: 700;
+  background: var(--destaque);
+}
+
+article {
+    border-top: 1px solid var(--indigo);
+    padding: 1.5rem 0;
+}
+
+time {
+    font-weight: 700;
+    color: var(--indigo);
+}
+
