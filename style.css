@@ -3,6 +3,7 @@
     --tinta: #161a23;
     --indigo: #2b3a67;
     --destaque: #88a4e1;
+
 }
 
 body {
@@ -38,3 +39,11 @@ time {
     color: var(--indigo);
 }
 
+dt {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+dd {
+  margin: 0 0 0.75rem 0;
+}
